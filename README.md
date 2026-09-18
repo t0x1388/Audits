@@ -6,7 +6,7 @@ Hey, I'm a security researcher hunting bugs on live protocols. I've also compete
 | Platform | Project | Severity   	| Report | Title |
 | ------- | ------- | -------	 | :-------:| ------- |
 | Immunefi | Livepeer | High(Dup) | [:page_facing_up:](bug-bounties/2026-08-05-Livepeer.md) | Permanent freezing of unclaimed yield |
-| Immunefi | Veda  | Critical |[:page_facing_up:](https://gist.github.com/t0x1388/ca4b428ef6e839784e70adba0e3438cb) | Solver bot can be drained — $200k+ at risk across multiple chains|
+| Direct Disclosure | Veda  | Critical |[:page_facing_up:](https://gist.github.com/t0x1388/ca4b428ef6e839784e70adba0e3438cb) | Solver bot can be drained — $200k+ at risk across multiple chains|
 | Immunefi | Renzo | High | [:page_facing_up:](bug-bounties/2026-02-19-Renzo.md) | Validator consolidation can stall checkpoint operations|
 | Immunefi | Livepeer | High | [:page_facing_up:](bug-bounties/2025-10-09-Livepeer.md) | Delegators receive fewer fees due to incorrect reward calculation|
 | Immunefi | Metronome | Critical | [:page_facing_up:](bug-bounties/2025-05-21-Metronome.md) | modifier `updateRewardsBeforeMintOrBurn` passes incorrect token addr to `updateBeforeMintOrBurn`, allowing reward token to be drained across every distributor |
